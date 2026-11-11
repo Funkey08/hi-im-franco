@@ -20,6 +20,7 @@ import epflFig from "../assets/projects/epfl-das-change.avif";
 import breast from "../assets/projects/breast-cancer-integrated-gradients.avif";
 import topomap from "../assets/carousel/academic/topomap.avif";
 import betterYears from "../assets/projects/betteryears.avif";
+import satisTractory from "../assets/projects/satistractory-explorer.webp";
 import cvd from "../assets/projects/cvd-heart-failure-asmr.avif";
 import tiRig from "../assets/projects/ti-task-rig.avif";
 import awEpfl from "../assets/awards/epfl.png";
@@ -306,6 +307,14 @@ export const PROJECTS: Project[] = [
     desc: "An automated MNE-Python pipeline for resting-state EEG from depression patients and controls: artifact removal, source localization to 61 cortical regions, and connectivity features. Multivariate coupling features got 7 of 12 held-out subjects right versus 6 by chance, and 7 of the top 10 features were frontal–parietal.",
     tools: ["Python", "MNE-Python", "scikit-learn", "random forests"],
     links: [{ label: "GitHub ↗", href: "https://github.com/Funkey08/Automated-Connectivity-Neuroimaging-Analysis-Pipeline" }],
+  },
+  {
+    slug: "satistractory", title: "SatisTractory",
+    status: { label: "1st place · hackathon", tone: "live" }, meta: "Lovable Hackathon x Startup Trek · Nov 2026",
+    figure: { image: satisTractory },
+    desc: "Type any U.S. address and see how its census tract compares to the state on 19 CDC PLACES measures of mental health, chronic disease, social needs and access to care. A difference is only called worse or better when the state average falls outside the tract's confidence interval, and an Explorer maps every tract in a county (pictured: food insecurity across Boston). I came up with the idea, built the first version and gave the winning presentation.",
+    tools: ["TypeScript", "React", "Supabase", "CDC PLACES", "Census APIs", "Leaflet", "Vitest"],
+    links: [{ label: "GitHub ↗", href: "https://github.com/Funkey08/SatisTractory" }, { label: "live demo ↗", href: "https://satistractory.lovable.app/" }],
   },
   {
     slug: "betteryears", title: "BetterYears",
