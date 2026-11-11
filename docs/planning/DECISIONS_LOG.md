@@ -172,3 +172,7 @@ Prototype updated in place (`nixie_home.html`; round-3 backup since deleted).
 - Leblanc caption is now "Yongen-Jaya, Tokyo".
 - Deploys go straight from main (Franco's call, Nov 5).
 
+
+## Round 24 · Nov 10, 2026 — SatisTractory added
+- New Work project card (after the EEG pipeline, before BetterYears) and a Home carousel card (after CHIS): SatisTractory, 1st place at the Lovable Hackathon x Startup Trek. Figure: the Explorer choropleth of food insecurity in Suffolk County, cropped from the live app.
+- Role wording from Franco: came up with the idea, built the first version, gave the winning presentation. No team size stated. Links: GitHub repo + live demo (satistractory.lovable.app).
