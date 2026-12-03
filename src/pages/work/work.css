@@ -161,6 +161,9 @@
 .role-when { font: 11px var(--font-mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--faint); }
 .role h3 { margin: 3px 0; font: 500 21px / 1.25 var(--font-display); letter-spacing: 0.02em; color: var(--ink); }
 .role h3 small { font: 400 13.5px var(--font-sans); letter-spacing: 0; color: var(--dim); }
+.role-link { color: inherit; text-decoration: none; transition: color 0.2s, text-shadow 0.2s; }
+.role-link span { margin-left: 4px; font: 400 13px var(--font-sans); color: var(--dim); vertical-align: 3px; }
+.role-link:hover, .role-link:focus-visible { color: var(--amber, #ffb15c); text-shadow: 0 0 12px rgba(255, 166, 77, 0.45); }
 .role p { margin: 0; max-width: 800px; font-size: 15px; color: var(--color-ink-2); }
 .flash { animation: flash 1.4s ease-out; }
 @keyframes flash { 0%, 30% { background: rgba(125, 255, 176, 0.1); box-shadow: 0 0 0 8px rgba(125, 255, 176, 0.1); } 100% { background: transparent; box-shadow: 0 0 0 8px transparent; } }
@@ -274,6 +277,8 @@
   .inst-wires, .inst-hub { display: none; }
   .plaque { position: relative; left: auto; top: auto; width: auto; translate: none; rotate: none; animation: none; }
   .plaque-note { display: none; }
+  /* an odd plaque out sits centred under the grid instead of hanging off the left column */
+  .plaque:last-of-type:nth-of-type(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 6px); }
   .counters { grid-template-columns: 1fr 1fr; }
   .pcard.flag { grid-template-columns: 1fr; }
   .pcard.flag .pfig { min-height: 0; aspect-ratio: 16 / 9; border-right: 0; border-bottom: 1px solid #3a2c20; }

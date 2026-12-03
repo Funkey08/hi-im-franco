@@ -74,7 +74,7 @@ function Experience() {
         {ROLES.map((r) => (
           <li key={r.id} id={`role-${r.id}`} className="role">
             <div className="role-when">{r.when}</div>
-            <h3>{r.org} <small>· {r.title}</small></h3>
+            <h3>{r.href ? <a className="role-link" href={r.href} target="_blank" rel="noreferrer">{r.org}<span aria-hidden="true">↗</span></a> : r.org} <small>· {r.title}</small></h3>
             <p>{r.line}</p>
           </li>
         ))}
