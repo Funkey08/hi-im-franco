@@ -277,6 +277,8 @@
   .inst-wires, .inst-hub { display: none; }
   .plaque { position: relative; left: auto; top: auto; width: auto; translate: none; rotate: none; animation: none; }
   .plaque-note { display: none; }
+  /* an odd plaque out sits centred under the grid instead of hanging off the left column */
+  .plaque:last-of-type:nth-of-type(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 6px); }
   .counters { grid-template-columns: 1fr 1fr; }
   .pcard.flag { grid-template-columns: 1fr; }
   .pcard.flag .pfig { min-height: 0; aspect-ratio: 16 / 9; border-right: 0; border-bottom: 1px solid #3a2c20; }
