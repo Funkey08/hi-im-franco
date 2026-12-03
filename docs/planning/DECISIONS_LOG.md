@@ -176,3 +176,8 @@ Prototype updated in place (`nixie_home.html`; round-3 backup since deleted).
 ## Round 24 · Nov 10, 2026 — SatisTractory added
 - New Work project card (after the EEG pipeline, before BetterYears) and a Home carousel card (after CHIS): SatisTractory, 1st place at the Lovable Hackathon x Startup Trek. Figure: the Explorer choropleth of food insecurity in Suffolk County, cropped from the live app.
 - Role wording from Franco: came up with the idea, built the first version, gave the winning presentation. No team size stated. Links: GitHub repo + live demo (satistractory.lovable.app).
+
+## Round 25 · Dec 3, 2026 — Ventenial named
+- The i-Lab role is no longer stealth: Franco is **co-founder of Ventenial** (ventenial.com). The Experience entry `ventenial` replaces `ilab` (org links to ventenial.com with a small ↗); its one-liner reuses the public hero line of ventenial.com, no traction claims.
+- New Ventenial plaque on the institutions map (top right, bone plate), logo = the 06 Coverage mark the company site uses, with an outlined Inter Tight SemiBold wordmark proportioned like the ventenial.com header (`src/assets/logos/ventenial.svg`, built by `VENTENIAL/Ventenial Logos/concepts/build.py`'s Shaper). The i-Lab plaque now reads "Home of Ventenial · also MIT Orbit" and both plaques jump to the Ventenial entry.
+
